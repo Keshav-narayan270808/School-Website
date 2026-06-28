@@ -1,0 +1,128 @@
+body{
+    background-color: #e09358c7;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+header {
+    object-fit:scale-down;
+    height: 400px;
+    background-image: url("Dav hudco.jpg");
+    background-size: cover;
+    border: 15px solid #e19f6cc7;
+    padding: 20px;
+    text-align: center;
+}  
+
+h1{
+    text-shadow: 2px 2px 4px #000000;
+    text-align:center;
+    height:100px; width: 40%;
+    margin: 20px auto;
+    color:rgb(255, 0, 0)
+}
+h2{
+    text-decoration: underline;
+    color: #000;
+}
+label{
+    font-size: 18px;
+    text-decoration:underline;
+    text-align:center;
+    display: block;
+    margin-bottom: 10px;
+}
+select{
+    size: 1;
+    text-align: center;
+    font-size: 16px;
+    background-color: rgba(242, 242, 143, 0.678);
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 10px solid #e09358c7;
+    border-radius: 4px;
+}
+p{
+    color: #000000;
+    font-size: 18px;
+    border: 10px solid #e09358c7;
+    padding: 10px;
+    background-color: rgba(242, 242, 143, 0.678);
+    font-family: cursive;
+}
+
+nav ul {
+    border: 10px solid #e09358c7;
+    list-style-type: none;
+    padding: 0;
+    margin: 0 solid #e09358c7;
+    background-color: #000000c7;
+    overflow: hidden;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.dark-overlay {
+    background-color: rgba(0, 0, 0, 0.7); /* Black with 70% transparency */
+    color: white; /* Text color */
+    padding: 20px;
+}
+/* Navigation bar styles */
+.navbar ul li a {
+ float: left;
+ color: #f2f2f2;
+ text-align: center;
+ padding: 14px 16px;
+ text-decoration: none;
+ font-size: 17px;
+}
+/* Change background color on hover */
+.navbar ul li a:hover {
+ background-color: #dddddd1c;
+}
+/* input*/
+input, textarea {
+    width: 97%;
+    margin-bottom: 20px;
+    border-radius: 5%;
+    color: #000000;
+    font-size: 18px;
+    border: 10px solid #e09358c7;
+    padding: 10px;
+    background-color: rgba(242, 242, 143, 0.678);
+    text-align: center;
+}
+input[type="submit"] {
+    width: 100%;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+aside {
+    position: fixed;
+    top: 10%;
+    right: 0;
+    transform: translateY(-50%);
+    background-color: rgba(242, 186, 143, 0.918);
+    padding: 10px;
+    border-radius: 4px 0 0 4px;
+}
+aside a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 5px 5px;
+    text-decoration: none;
+}
+#LOL {
+    color: blue;
+    text-decoration:dotted;
+    background-color: rgb(48, 48, 4);
+}
