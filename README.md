@@ -1,5 +1,5 @@
-Add new HTML pages for About, Achievements, Admissions, and Contact sections; create corresponding CSS and JS files
-
+               USED HTML AND CSS TO MAKE A WEBSITE FOR ANY XYZ SCHOOL 
+               
 Created about.html with embedded YouTube video.
 
 Added achivement.html detailing school achievements in academics and sports.
